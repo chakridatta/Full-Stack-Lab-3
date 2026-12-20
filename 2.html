@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model and Layout</title>
+
+    <style>
+
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        /* Three Divs Side by Side */
+        .box {
+            display: inline-block;
+            width: 150px;
+            height: 100px;
+            padding: 15px;
+            margin: 10px;
+            border: 3px solid red;
+            border-radius: 15px;
+            text-align: center;
+            background-color: lightyellow;
+        }
+
+        /* Block Display */
+        .block {
+            display: block;
+            background-color: lightblue;
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid blue;
+        }
+
+        /* Inline Display */
+        .inline {
+            display: inline;
+            background-color: lightgreen;
+            padding: 10px;
+            border: 2px solid green;
+        }
+
+        /* Inline-Block Display */
+        .inlineblock {
+            display: inline-block;
+            width: 120px;
+            height: 50px;
+            background-color: lightpink;
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid red;
+        }
+
+        /* Border Box */
+        .borderbox {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid blue;
+            background-color: lightblue;
+            margin: 10px;
+        }
+
+        /* Content Box */
+        .contentbox {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid green;
+            background-color: lightgreen;
+            margin: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model and Layout Fundamentals</h1>
+
+    <h2>1. Three Div Elements Side by Side</h2>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+
+    <h2>2. Display: Block</h2>
+
+    <div class="block">Block Element 1</div>
+    <div class="block">Block Element 2</div>
+
+    <h2>3. Display: Inline</h2>
+
+    <span class="inline">Inline Element 1</span>
+    <span class="inline">Inline Element 2</span>
+
+    <h2>4. Display: Inline-Block</h2>
+
+    <div class="inlineblock">Inline Block 1</div>
+    <div class="inlineblock">Inline Block 2</div>
+    <div class="inlineblock">Inline Block 3</div>
+
+    <h2>5. Box Sizing: Border Box</h2>
+
+    <div class="borderbox">
+        Border Box Example
+    </div>
+
+    <h2>6. Box Sizing: Content Box</h2>
+
+    <div class="contentbox">
+        Content Box Example
+    </div>
+
+</body>
+</html>
