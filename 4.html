@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Bar and Responsive Media Queries</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        nav {
+            background-color: navy;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        li {
+            display: inline-block;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+        }
+
+        li a:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        /* Responsive Media Query */
+        @media (max-width: 600px) {
+
+            li {
+                display: block;
+            }
+
+            ul {
+                text-align: left;
+            }
+
+        }
+
+        .content {
+            text-align: center;
+            padding: 30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Navigation Bar</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+
+        <h2>Welcome to My Website</h2>
+
+        <p>
+            This webpage demonstrates a responsive
+            navigation bar using HTML and CSS.
+        </p>
+
+        <p>
+            Resize the browser window to observe
+            the navigation menu.
+        </p>
+
+    </div>
+
+</body>
+</html>
