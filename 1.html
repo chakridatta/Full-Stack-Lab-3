@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors and Basic Styling</title>
+
+    <style>
+        /* 1. Element Selector */
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+
+        /* 2. ID Selector */
+        #mydiv {
+            background-color: lightyellow;
+            border: 2px solid orange;
+            padding: 15px;
+        }
+
+        /* 3. Class Selector */
+        .special {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 4. Attribute Selector */
+        a[href*="http"] {
+            color: green;
+            text-decoration: none;
+        }
+
+        /* 5. Pseudo-class */
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* 6. Pseudo-element */
+        p::first-letter {
+            font-size: 30px;
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* 7. nth-child Selector */
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        /* 8. Before Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Selectors and Basic Styling</h1>
+
+    <h2>Introduction</h2>
+
+    <p>
+        CSS is used to style and design HTML web pages.
+    </p>
+
+    <p>
+        CSS selectors help us target specific HTML elements.
+    </p>
+
+    <h2>My Favourite Subjects</h2>
+
+    <ul>
+        <li class="special">Python</li>
+        <li>Java</li>
+        <li class="special">HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>DBMS</li>
+    </ul>
+
+    <h2>Unique ID Example</h2>
+
+    <div id="mydiv">
+        This is a div element styled using an ID selector.
+    </div>
+
+    <h2>Useful Links</h2>
+
+    <a href="https://www.google.com">Visit Google</a>
+    <br><br>
+    <a href="https://www.wikipedia.org">Visit Wikipedia</a>
+
+</body>
+</html>
